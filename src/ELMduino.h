@@ -32,7 +32,7 @@ constexpr uint8_t MONITOR_STATUS_SINCE_DTC_CLEARED = 1;   // 0x01 - bit encoded
 constexpr uint8_t FREEZE_DTC                       = 2;   // 0x02 -
 constexpr uint8_t FUEL_SYSTEM_STATUS               = 3;   // 0x03 - bit encoded
 constexpr uint8_t ENGINE_LOAD                      = 4;   // 0x04 - %
-constexpr uint8_t ENGINE_COOLANT_TEMP              = 5;   // 0x05 - °C
+constexpr uint8_t ENGINE_COOLANT_TEMP              = 5;   // 0x05 - Ãƒâ€šdegrees Celsius
 constexpr uint8_t SHORT_TERM_FUEL_TRIM_BANK_1      = 6;   // 0x06 - %
 constexpr uint8_t LONG_TERM_FUEL_TRIM_BANK_1       = 7;   // 0x07 - %
 constexpr uint8_t SHORT_TERM_FUEL_TRIM_BANK_2      = 8;   // 0x08 - %
@@ -41,8 +41,8 @@ constexpr uint8_t FUEL_PRESSURE                    = 10;  // 0x0A - kPa
 constexpr uint8_t INTAKE_MANIFOLD_ABS_PRESSURE     = 11;  // 0x0B - kPa
 constexpr uint8_t ENGINE_RPM                       = 12;  // 0x0C - rpm
 constexpr uint8_t VEHICLE_SPEED                    = 13;  // 0x0D - km/h
-constexpr uint8_t TIMING_ADVANCE                   = 14;  // 0x0E - ° before TDC
-constexpr uint8_t INTAKE_AIR_TEMP                  = 15;  // 0x0F - °C
+constexpr uint8_t TIMING_ADVANCE                   = 14;  // 0x0E - Ãƒâ€šdegrees before TDC
+constexpr uint8_t INTAKE_AIR_TEMP                  = 15;  // 0x0F - Ãƒâ€šdegrees Celsius
 constexpr uint8_t MAF_FLOW_RATE                    = 16;  // 0x10 - g/s
 constexpr uint8_t THROTTLE_POSITION                = 17;  // 0x11 - %
 constexpr uint8_t COMMANDED_SECONDARY_AIR_STATUS   = 18;  // 0x12 - bit encoded
@@ -88,10 +88,10 @@ constexpr uint8_t OXYGEN_SENSOR_5_C                = 56;  // 0x38 - ratio mA
 constexpr uint8_t OXYGEN_SENSOR_6_C                = 57;  // 0x39 - ratio mA
 constexpr uint8_t OXYGEN_SENSOR_7_C                = 58;  // 0x3A - ratio mA
 constexpr uint8_t OXYGEN_SENSOR_8_C                = 59;  // 0x3B - ratio mA
-constexpr uint8_t CATALYST_TEMP_BANK_1_SENSOR_1    = 60;  // 0x3C - °C
-constexpr uint8_t CATALYST_TEMP_BANK_2_SENSOR_1    = 61;  // 0x3D - °C
-constexpr uint8_t CATALYST_TEMP_BANK_1_SENSOR_2    = 62;  // 0x3E - °C
-constexpr uint8_t CATALYST_TEMP_BANK_2_SENSOR_2    = 63;  // 0x3F - °C
+constexpr uint8_t CATALYST_TEMP_BANK_1_SENSOR_1    = 60;  // 0x3C - Ãƒâ€šdegrees Celsius
+constexpr uint8_t CATALYST_TEMP_BANK_2_SENSOR_1    = 61;  // 0x3D - Ãƒâ€šdegrees Celsius
+constexpr uint8_t CATALYST_TEMP_BANK_1_SENSOR_2    = 62;  // 0x3E - Ãƒâ€šdegrees Celsius
+constexpr uint8_t CATALYST_TEMP_BANK_2_SENSOR_2    = 63;  // 0x3F - Ãƒâ€šdegrees Celsius
 
 constexpr uint8_t SUPPORTED_PIDS_41_60             = 64;  // 0x40 - bit encoded
 constexpr uint8_t MONITOR_STATUS_THIS_DRIVE_CYCLE  = 65;  // 0x41 - bit encoded
@@ -99,7 +99,7 @@ constexpr uint8_t CONTROL_MODULE_VOLTAGE           = 66;  // 0x42 - V
 constexpr uint8_t ABS_LOAD_VALUE                   = 67;  // 0x43 - %
 constexpr uint8_t FUEL_AIR_COMMANDED_EQUIV_RATIO   = 68;  // 0x44 - ratio
 constexpr uint8_t RELATIVE_THROTTLE_POSITION       = 69;  // 0x45 - %
-constexpr uint8_t AMBIENT_AIR_TEMP                 = 70;  // 0x46 - °C
+constexpr uint8_t AMBIENT_AIR_TEMP                 = 70;  // 0x46 - Ãƒâ€šdegrees Celsius
 constexpr uint8_t ABS_THROTTLE_POSITION_B          = 71;  // 0x47 - %
 constexpr uint8_t ABS_THROTTLE_POSITION_C          = 72;  // 0x48 - %
 constexpr uint8_t ABS_THROTTLE_POSITION_D          = 73;  // 0x49 - %
@@ -121,8 +121,8 @@ constexpr uint8_t LONG_TERM_SEC_OXY_SENS_TRIM_2_4  = 88;  // 0x58 - %
 constexpr uint8_t FUEL_RAIL_ABS_PRESSURE           = 89;  // 0x59 - kPa
 constexpr uint8_t RELATIVE_ACCELERATOR_PEDAL_POS   = 90;  // 0x5A - %
 constexpr uint8_t HYBRID_BATTERY_REMAINING_LIFE    = 91;  // 0x5B - %
-constexpr uint8_t ENGINE_OIL_TEMP                  = 92;  // 0x5C - °C
-constexpr uint8_t FUEL_INJECTION_TIMING            = 93;  // 0x5D - °
+constexpr uint8_t ENGINE_OIL_TEMP                  = 92;  // 0x5C - Ãƒâ€šdegrees Celsius
+constexpr uint8_t FUEL_INJECTION_TIMING            = 93;  // 0x5D - Ãƒâ€šdegrees
 constexpr uint8_t ENGINE_FUEL_RATE                 = 94;  // 0x5E - L/h
 constexpr uint8_t EMISSION_REQUIREMENTS            = 95;  // 0x5F - bit encoded
 
@@ -232,7 +232,7 @@ const char * const SET_PROTOCOL_TO_H_SAVE     = "AT SP %c";    // OBD
 const char * const SET_PROTOCOL_TO_AUTO_SAVE  = "AT SP 00";    // OBD
 const char * const SET_REC_ADDRESS            = "AT SR %02d";  // OBD
 const char * const SET_STANDARD_SEARCH_ORDER  = "AT SS";       // OBD
-const char * const SET_TIMEOUT_TO_H_X_4MS     = "AT ST %02d";  // OBD
+const char * const SET_TIMEOUT_TO_H_X_4MS     = "AT ST %02X";  // OBD
 const char * const SET_WAKEUP_TO_H_X_20MS     = "AT SW %02d";  // ISO
 const char * const SET_TESTER_ADDRESS_TO      = "AT TA %02d";  // OBD
 const char * const TRY_PROT_H_AUTO_SEARCH     = "AT TP A%c";   // OBD
@@ -246,7 +246,7 @@ const char * const RESET_ALL                  = "AT Z";        // General
 //-------------------------------------------------------------------------------------//
 // Class constants
 //-------------------------------------------------------------------------------------//
-constexpr float  KPH_MPH_CONVERT       = 0.6213711922;
+constexpr float  KPH_MPH_CONVERT       = 0.6213711922f;
 constexpr int8_t QUERY_LEN             = 9;
 constexpr int8_t ELM_SUCCESS           = 0;
 constexpr int8_t ELM_NO_RESPONSE       = 1;
@@ -275,152 +275,285 @@ typedef enum { SEND_COMMAND,
                DECODED_OK,
                ERROR } obd_cmd_states;
 
-// Pointers to existing response bytes, to be used for new calculators without breaking 
-// backward compatability with code that may use the above response bytes. 
-static byte response_A;
-static byte response_B;
-static byte response_C;
-static byte response_D;
-static byte response_E;
-static byte response_F;
-static byte response_G;
-static byte response_H;
-
-
+/**
+ * @brief ELM327 adapter driver with blocking commands and polled OBD telemetry.
+ *
+ * The caller owns the Stream and must keep it alive while in use. Each driver
+ * owns its receive buffer. Use one operation at a time per instance.
+ * Poll a telemetry getter with the same arguments until nb_rx_state changes
+ * from ELM_GETTING_MSG. A zero reading is meaningful only with ELM_SUCCESS.
+ */
 class ELM327
 {
 public:
-    Stream* elm_port;
+    /// Construct an inactive driver. Call begin() to attach a stream.
+    ELM327() = default;
+    ELM327(const ELM327 &) = delete;
+    ELM327 &operator=(const ELM327 &) = delete;
 
-    bool connected = false;
-    bool specifyNumResponses = true;
-    bool debugMode;
-    char* payload;
-    uint16_t PAYLOAD_LEN;
-    int8_t nb_rx_state = ELM_GETTING_MSG;
-    uint64_t response = 0;
-    uint16_t recBytes;
-    uint8_t numPayChars;
-    uint16_t timeout_ms;
-    byte responseByte_0;
-    byte responseByte_1;
-    byte responseByte_2;
-    byte responseByte_3;
-    byte responseByte_4;
-    byte responseByte_5;
-    byte responseByte_6;
-    byte responseByte_7;
-    
-    
+    Stream* elm_port = nullptr; ///< Active stream owned by the caller.
+
+    bool connected = false; ///< Whether the latest command received a prompt without an unable-to-connect error.
+    bool specifyNumResponses = true; ///< Append the requested count to formatted diagnostic commands.
+    bool debugMode = false; ///< Enable diagnostic output on Serial.
+    char* payload = nullptr; ///< Library-owned, NUL-terminated receive buffer. Its contents change on the next command.
+    uint16_t PAYLOAD_LEN = 0; ///< Capacity of payload excluding its terminator.
+    int8_t nb_rx_state = ELM_GETTING_MSG; ///< Receive status for the current operation.
+    uint64_t response = 0; ///< Latest decoded PID data, accumulated most significant byte first.
+    uint16_t recBytes = 0; ///< Number of retained characters in payload.
+    uint8_t numPayChars = 0; ///< Number of hexadecimal data digits decoded into response.
+    uint16_t timeout_ms = 0; ///< Host-side command deadline in milliseconds.
+    byte responseByte_0 = 0; ///< Raw response byte at index 0, counted from the least significant byte.
+    byte responseByte_1 = 0; ///< Raw response byte at index 1, counted from the least significant byte.
+    byte responseByte_2 = 0; ///< Raw response byte at index 2, counted from the least significant byte.
+    byte responseByte_3 = 0; ///< Raw response byte at index 3, counted from the least significant byte.
+    byte responseByte_4 = 0; ///< Raw response byte at index 4, counted from the least significant byte.
+    byte responseByte_5 = 0; ///< Raw response byte at index 5, counted from the least significant byte.
+    byte responseByte_6 = 0; ///< Raw response byte at index 6, counted from the least significant byte.
+    byte responseByte_7 = 0; ///< Raw response byte at index 7, counted from the least significant byte.
+
+
+    /// Result of a stored diagnostic trouble code request.
     struct dtcResponse {
-        uint8_t codesFound = 0;
-        char    codes[DTC_MAX_CODES][DTC_CODE_LEN];
-    } DTC_Response;
-    
+        uint8_t codesFound = 0; ///< Number of stored entries, up to DTC_MAX_CODES.
+        char    codes[DTC_MAX_CODES][DTC_CODE_LEN] = {}; ///< NUL-terminated five-character trouble codes.
+    } DTC_Response; ///< Result from the latest currentDTCCodes() request.
+
+    /**
+     * @brief Allocate the receive buffer and initialize the adapter.
+     * @param stream Stream already opened by the caller.
+     * @param debug Enable diagnostic output on Serial.
+     * @param timeout Command deadline in milliseconds.
+     * @param protocol ELM327 protocol digit or letter. Use '0' for automatic selection.
+     * @param payloadLen Receive capacity in characters, excluding the NUL terminator.
+     * @param dataTimeout Adapter timeout in milliseconds, encoded in 4 ms units.
+     * Zero selects the adapter's default.
+     * @return Whether adapter initialization succeeded.
+     */
     bool begin(Stream& stream, const bool& debug = false, const uint16_t& timeout = 1000, const char& protocol = '0', const uint16_t& payloadLen = 128, const byte& dataTimeout = 0);
+    /// Release the library-owned receive buffer.
     ~ELM327();
+    /**
+     * @brief Reset and configure the adapter using the stream and buffer from begin().
+     * @param protocol ELM327 protocol selector. Use '0' for automatic selection.
+     * @param dataTimeout Adapter timeout in milliseconds, rounded down to 4 ms units.
+     * Zero selects the adapter's default.
+     * @return Whether the adapter accepted the selected configuration.
+     */
     bool initializeELM(const char& protocol = '0', const byte& dataTimeout = 0);
+    /// Drain bytes that are currently available on the stream.
     void flushInputBuff();
+    /// Decode the first matching line for the last queryPID() into response and responseByte_0 through responseByte_7.
     uint64_t findResponse();
+    /**
+     * @brief Send a diagnostic request and save the expected response header.
+     * @param service Diagnostic service byte.
+     * @param pid One- or two-byte parameter identifier.
+     * @param num_responses Requested adapter response count, appended if enabled.
+     */
     void queryPID(const uint8_t& service, const uint16_t& pid, const uint8_t& num_responses = 1);
+    /// Send a raw PID command and save its header. Use the numeric overload for ambiguous PID lengths.
     void queryPID(char queryStr[]);
+    /**
+     * @brief Start or poll a diagnostic request.
+     * @param service Diagnostic service byte.
+     * @param pid One- or two-byte parameter identifier.
+     * @param num_responses Requested adapter response count.
+     * @param numExpectedBytes Number of data bytes for conversion (1 through 8).
+     * @param scaleFactor Linear multiplier when no built-in calculator applies.
+     * @param bias Linear offset when no built-in calculator applies.
+     * @return Converted reading on ELM_SUCCESS, or zero while waiting or on failure.
+     */
     double processPID(const uint8_t& service, const uint16_t& pid, const uint8_t& num_responses, const uint8_t& numExpectedBytes, const double& scaleFactor = 1, const float& bias = 0);
+    /// Send a command followed by carriage return and start the receive deadline.
     void sendCommand(const char *cmd);
+    /// Send a command, wait for the prompt or an error, and return its ELM status.
     int8_t sendCommand_Blocking(const char *cmd);
+    /// Poll one input character and return the current ELM receive status. Terminal status persists until the next command.
     int8_t get_response();
+    /// Return whether the current command deadline has elapsed.
     bool timeout();
+    /// Convert the raw data to the requested width and apply scale and bias. Return zero for an invalid width.
     double conditionResponse(const uint8_t& numExpectedBytes, const double& scaleFactor = 1, const double& bias = 0);
+    /// Call a response converter. Return zero when the function pointer is null.
     double conditionResponse(double (*func)());
+    /// Return the built-in Mode 01 calculator or null. Oxygen sensor calculators
+    /// return voltage for PIDs 0x14 through 0x1B and equivalence ratio for wideband PIDs.
+    /// Callbacks use data from the latest converted PID and share storage across instances.
     double (*selectCalculator(uint16_t pid))();
+    /// Poll the DC voltage measured at the adapter, in volts.
     float  batteryVoltage(void);
+    /**
+     * @brief Read and decode the vehicle identification number synchronously.
+     * @param[out] vin Writable array of at least 18 bytes for the 17 characters and NUL.
+     * @return ELM receive status. A writable output is empty on error.
+     */
     int8_t get_vin_blocking(char vin[]);
+    /// Clear diagnostic trouble codes synchronously. Obtain user confirmation before calling this method.
     bool   resetDTC();
+    /// Read stored trouble codes into DTC_Response. With isBlocking false, poll until nb_rx_state is terminal.
     void   currentDTCCodes(const bool& isBlocking = true);
+    /// Poll support for a Mode 01 PID from 0x01 through 0x80. Check nb_rx_state to distinguish false from pending or failed.
     bool   isPidSupported(uint8_t pid);
+    /// Assemble numbered CAN frames in payload in place and update recBytes and nb_rx_state.
     void parseMultiLineResponse();
-    
+
+    /// Poll the bitmap for Mode 01 PIDs 0x01 through 0x20. The first PID is the most significant bit.
     uint32_t supportedPIDs_1_20();
 
+    /// Poll the MIL, trouble-code count, and monitor readiness bit fields since codes were cleared.
     uint32_t monitorStatus();
+    /// Poll the raw trouble code that triggered the freeze frame.
     uint16_t freezeDTC();
+    /// Poll the two fuel-system status bytes as a packed value.
     uint16_t fuelSystemStatus();
+    /// Poll the current engine load in percent.
     float    engineLoad();
+    /// Poll the current engine coolant temp in degrees Celsius.
     float    engineCoolantTemp();
+    /// Poll short-term fuel trim for bank 1, in percent.
     float    shortTermFuelTrimBank_1();
+    /// Poll long-term fuel trim for bank 1, in percent.
     float    longTermFuelTrimBank_1();
+    /// Poll short-term fuel trim for bank 2, in percent.
     float    shortTermFuelTrimBank_2();
+    /// Poll long-term fuel trim for bank 2, in percent.
     float    longTermFuelTrimBank_2();
+    /// Poll fuel pressure in kPa.
     float    fuelPressure();
+    /// Poll intake manifold absolute pressure in kPa.
     uint8_t  manifoldPressure();
+    /// Poll engine speed in revolutions per minute.
     float    rpm();
+    /// Poll vehicle speed in km/h.
     int32_t  kph();
+    /// Poll vehicle speed in mph.
     float    mph();
+    /// Poll timing advance in degrees before Top Dead Center (TDC).
     float    timingAdvance();
+    /// Poll intake air temperature in degrees Celsius.
     float    intakeAirTemp();
+    /// Poll mass air flow in g/s.
     float    mafRate();
+    /// Poll throttle position in percent.
     float    throttle();
+    /// Poll commanded secondary air status.
     uint8_t  commandedSecAirStatus();
+    /// Poll oxygen sensor presence for two banks with four sensors per bank.
     uint8_t  oxygenSensorsPresent_2banks();
+    /// Poll the OBD compliance code.
     uint8_t  obdStandards();
+    /// Poll oxygen sensor presence for four banks with two sensors per bank.
     uint8_t  oxygenSensorsPresent_4banks();
+    /// Poll Power Take Off (PTO) status.
     bool     auxInputStatus();
+    /// Poll run time since engine start in s.
     uint16_t runTime();
 
 
+    /// Poll the bitmap for Mode 01 PIDs 0x21 through 0x40. The first PID is the most significant bit.
     uint32_t supportedPIDs_21_40();
 
+    /// Poll distance traveled with malfunction indicator lamp (MIL) on in km.
     uint16_t distTravelWithMIL();
+    /// Poll fuel Rail Pressure (relative to manifold vacuum) in kPa.
     float    fuelRailPressure();
+    /// Poll fuel Rail Gauge Pressure (diesel, or gasoline direct injection) in kPa.
     float    fuelRailGuagePressure();
+    /// Poll commanded Exhaust Gas Recirculation (EGR) in percent.
     float    commandedEGR();
+    /// Poll Exhaust Gas Recirculation (EGR) error in percent.
     float    egrError();
+    /// Poll commanded evaporative purge in percent.
     float    commandedEvapPurge();
+    /// Poll fuel tank level input in percent.
     float    fuelLevel();
+    /// Poll num warm-ups since codes cleared.
     uint8_t  warmUpsSinceCodesCleared();
+    /// Poll distance traveled since codes cleared in km.
     uint16_t distSinceCodesCleared();
+    /// Poll evap. system vapor pressure in Pa.
     float    evapSysVapPressure();
+    /// Poll absolute barometric pressure in kPa.
     uint8_t  absBaroPressure();
+    /// Poll catalyst temperature at bank 1, sensor 1, in degrees Celsius.
     float    catTempB1S1();
+    /// Poll catalyst temperature at bank 2, sensor 1, in degrees Celsius.
     float    catTempB2S1();
+    /// Poll catalyst temperature at bank 1, sensor 2, in degrees Celsius.
     float    catTempB1S2();
+    /// Poll catalyst temperature at bank 2, sensor 2, in degrees Celsius.
     float    catTempB2S2();
 
+    /// Poll the bitmap for Mode 01 PIDs 0x41 through 0x60. The first PID is the most significant bit.
     uint32_t supportedPIDs_41_60();
 
+    /// Poll monitor readiness bit fields for the current drive cycle.
     uint32_t monitorDriveCycleStatus();
+    /// Poll control module voltage in V.
     float    ctrlModVoltage();
+    /// Poll absolute load value in percent.
     float    absLoad();
+    /// Poll commanded air-fuel equivalence ratio.
     float    commandedAirFuelRatio();
+    /// Poll relative throttle position in percent.
     float    relativeThrottle();
+    /// Poll ambient air temperature in degrees Celsius.
     float    ambientAirTemp();
+    /// Poll absolute throttle position B in percent.
     float    absThrottlePosB();
+    /// Poll absolute throttle position C in percent.
     float    absThrottlePosC();
+    /// Poll absolute throttle position D in percent.
     float    absThrottlePosD();
+    /// Poll absolute throttle position E in percent.
     float    absThrottlePosE();
+    /// Poll absolute throttle position F in percent.
     float    absThrottlePosF();
+    /// Poll commanded throttle actuator in percent.
     float    commandedThrottleActuator();
+    /// Poll time run with MIL on in min.
     uint16_t timeRunWithMIL();
+    /// Poll time since trouble codes cleared in min.
     uint16_t timeSinceCodesCleared();
+    /// Poll maximum value for air flow rate from mass air flow sensor in g/s.
     float    maxMafRate();
+    /// Poll the SAE fuel type code.
     uint8_t  fuelType();
+    /// Poll ethanol fuel in percent.
     float    ethanolPercent();
+    /// Poll absolute evap. system vapor pressure in kPa.
     float    absEvapSysVapPressure();
+    /// Poll evap. system vapor pressure in Pa.
     float    evapSysVapPressure2();
+    /// Poll absolute fuel rail pressure in kPa.
     float    absFuelRailPressure();
+    /// Poll relative accelerator pedal position in percent.
     float    relativePedalPos();
+    /// Poll hybrid battery pack remaining life in percent.
     float    hybridBatLife();
+    /// Poll engine oil temperature in degrees Celsius.
     float    oilTemp();
+    /// Poll fuel injection timing in degrees.
     float    fuelInjectTiming();
+    /// Poll engine fuel rate in L/h.
     float    fuelRate();
+    /// Poll emission requirements to which vehicle is designed.
     uint8_t  emissionRqmts();
 
 
+    /// Poll the bitmap for Mode 01 PIDs 0x61 through 0x80. The first PID is the most significant bit.
     uint32_t supportedPIDs_61_80();
 
+    /// Poll driver's demanded engine torque in percent.
     float    demandedTorque();
+    /// Poll actual engine torque in percent.
     float    torque();
+    /// Poll engine reference torque in N m.
     uint16_t referenceTorque();
+    /// Poll auxiliary input/output supported.
     uint16_t auxSupported();
+    /// Print the buffered payload and current ELM status to Serial.
     void     printError();
 
 
@@ -430,9 +563,11 @@ private:
     char        query[QUERY_LEN] = { '\0' };
     bool        longQuery = false;
     bool        isMode0x22Query = false;
-    uint32_t    currentTime;
-    uint32_t    previousTime;
-    double*     calculator;
+    uint32_t    previousTime = 0;
+    bool        manualPidQuery = false;
+
+    void clearResponse();
+    uint64_t alignedResponse(uint8_t numExpectedBytes) const;
 
     static double calculator_0C();
     static double calculator_10();
@@ -440,7 +575,6 @@ private:
     static double calculator_1F();
     static double calculator_22();
     static double calculator_23();
-    static double calculator_24();
     static double calculator_32();
     static double calculator_3C();
     static double calculator_42();
@@ -451,22 +585,16 @@ private:
     static double calculator_53();
     static double calculator_54();
     static double calculator_55();
-    static double calculator_59();
-    static double calculator_5D(); 
+    static double calculator_5D();
     static double calculator_5E();
-    static double calculator_61();
 
     obd_cmd_states nb_query_state = SEND_COMMAND; // Non-blocking query state
 
-    void    upper(char    string[],
-                  uint8_t buflen);
     void    formatQueryArray(const uint8_t&  service,
-                             const uint16_t& pid, 
+                             const uint16_t& pid,
                              const uint8_t&  num_responses);
 
-    uint8_t ctoi(uint8_t value);
-    int8_t  nextIndex(char const *str,
-                      char const *target,
-                      uint8_t     numOccur = 1);
+    int8_t   getResponse(bool preserveLines);
+    uint8_t  ctoi(uint8_t value);
     void    removeChar(char *from, const char *remove);
 };
